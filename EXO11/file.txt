@@ -1,0 +1,4 @@
+<Files "test.json">
+    Header set Access-Control-Allow-Origin "*"
+</Files>
+ 
